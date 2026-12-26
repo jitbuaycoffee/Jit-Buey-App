@@ -1,0 +1,15 @@
+{
+  "name": "jitbuay-map-tools",
+  "private": true,
+  "type": "module",
+  "description": "Regenerates the world map paths and country outlines embedded in app/index.html",
+  "scripts": {
+    "world": "node build-world.mjs",
+    "detail": "node build-detail.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "3.1.2",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}
